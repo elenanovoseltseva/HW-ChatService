@@ -69,6 +69,11 @@ object ChatService {
         return chats.removeIf { it.userId == userId }
     }
 
+    fun clear() {
+        chats.clear()
+        nextMessageId = 1
+    }
+
 }
 
 fun main() {
